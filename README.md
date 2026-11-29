@@ -38,5 +38,6 @@ PhD, Senior Engineer; visiting scholar at Georgia Tech in urban simulation. A pa
 - X：[@dantong_wong](https://x.com/dantong_wong)
 - 知乎 Zhihu：<https://www.zhihu.com/people/e5e7cd597119b3789d695afd4cadf24d>
 - GitHub：[@fly00722](https://github.com/fly00722)
+- LinkedIn：[Dantong Wang](https://www.linkedin.com/in/dantong-wang-4408085b/)
 
 <sub>截至 2026 年 11 月 · As of Nov 2026。本页所有内容均为公开、脱敏的个人信息。</sub>

@@ -1,10 +1,10 @@
 # 王聃同 · Dantong Wang
 
-**空天智能体技术负责人 · Space AI Agent Tech Lead**
+**椭圆时空（EllipSpace）空天智能体技术负责人 · Space AI Agent Tech Lead at EllipSpace**
 
-王聃同是空天智能体技术负责人，专注 AI 智能体在商业卫星星座中的落地。他主持空天智能体总体设计，做过遥感垂类大模型和灾害链 AI 推演系统。截至 2026 年 11 月，他带领跨学科研发团队，推进天地一体化的多星协同任务规划与星上智能。
+王聃同是椭圆时空（EllipSpace）空天智能体技术负责人，专注 AI 智能体在商业卫星星座中的落地。他主持空天智能体总体设计，做过遥感垂类大模型和灾害链 AI 推演系统。截至 2026 年 11 月，他带领跨学科研发团队，推进天地一体化的多星协同任务规划与星上智能。
 
-Dantong Wang is a Space AI Agent Tech Lead focused on bringing LLM agents to commercial satellite constellations. He leads the overall design of a space-agent framework for multi-satellite collaboration, and has built a remote-sensing vertical foundation model and a disaster-chain AI simulation system. As of Nov 2026, he leads a cross-disciplinary R&D team working on space–ground integrated tasking and onboard intelligence.
+Dantong Wang is a Space AI Agent Tech Lead at EllipSpace (椭圆时空) focused on bringing LLM agents to commercial satellite constellations. He leads the overall design of a space-agent framework for multi-satellite collaboration, and has built a remote-sensing vertical foundation model and a disaster-chain AI simulation system. As of Nov 2026, he leads a cross-disciplinary R&D team working on space–ground integrated tasking and onboard intelligence.
 
 ## 我在做什么 · What I work on
 
@@ -28,7 +28,11 @@ Dantong Wang is a Space AI Agent Tech Lead focused on bringing LLM agents to com
 
 ## 背景 · Background
 
+现就职于椭圆时空（EllipSpace）。
+
 博士、高级工程师；佐治亚理工学院（Georgia Tech）联合培养，城市仿真与跨学科建模出身。从遥感 / GIS 与系统仿真，一路走到多模态大模型与空天智能体。多次承担国家级、省部级科技项目的总体设计，持有多项发明专利。
+
+Currently at EllipSpace (椭圆时空).
 
 PhD, Senior Engineer; visiting scholar at Georgia Tech in urban simulation. A path from remote sensing, GIS and system simulation to multimodal LLMs and space AI agents. Led overall design for multiple national and provincial R&D programs; holds several invention patents.
 
@@ -36,7 +40,7 @@ PhD, Senior Engineer; visiting scholar at Georgia Tech in urban simulation. A pa
 
 - 个人站 Website：<https://fly00722.github.io>
 - X：[@dantong_wong](https://x.com/dantong_wong)
-- 知乎 Zhihu：<https://www.zhihu.com/people/e5e7cd597119b3789d695afd4cadf24d>
+- 知乎 Zhihu：<https://www.zhihu.com/people/ozixhha>
 - GitHub：[@fly00722](https://github.com/fly00722)
 - LinkedIn：[Dantong Wang](https://www.linkedin.com/in/dantong-wang-4408085b/)
 

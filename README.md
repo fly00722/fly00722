@@ -2,9 +2,9 @@
 
 **椭圆时空（EllipSpace）空天智能体技术负责人 · Space AI Agent Tech Lead at EllipSpace**
 
-王聃同是椭圆时空（EllipSpace）空天智能体技术负责人，专注 AI 智能体在商业卫星星座中的落地。他主持空天智能体总体设计，做过遥感垂类大模型和灾害链 AI 推演系统。截至 2026 年 11 月，他带领跨学科研发团队，推进天地一体化的多星协同任务规划与星上智能。
+王聃同是椭圆时空（EllipSpace）空天智能体技术负责人，专注 AI 智能体在商业卫星星座中的落地。他主持空天智能体总体设计，做过遥感垂类大模型和灾害链 AI 推演系统。截至 2026 年 11 月，他带领跨学科研发团队，推进天地一体化的多星协同任务规划与星上智能，并推进时空智能体（Spatiotemporal AI Agent）方向。
 
-Dantong Wang is a Space AI Agent Tech Lead at EllipSpace (椭圆时空) focused on bringing LLM agents to commercial satellite constellations. He leads the overall design of a space-agent framework for multi-satellite collaboration, and has built a remote-sensing vertical foundation model and a disaster-chain AI simulation system. As of Nov 2026, he leads a cross-disciplinary R&D team working on space–ground integrated tasking and onboard intelligence.
+Dantong Wang is a Space AI Agent Tech Lead at EllipSpace (椭圆时空) focused on bringing LLM agents to commercial satellite constellations. He leads the overall design of a space-agent framework for multi-satellite collaboration, and has built a remote-sensing vertical foundation model and a disaster-chain AI simulation system. As of Nov 2026, he leads a cross-disciplinary R&D team working on space–ground integrated tasking and onboard intelligence, and works on spatiotemporal AI agents (时空智能体).
 
 ## 我在做什么 · What I work on
 
@@ -14,8 +14,8 @@ Dantong Wang is a Space AI Agent Tech Lead at EllipSpace (椭圆时空) focused 
   *Multi-satellite discover → verify → downlink → assess loops; tasking under ephemeris, situational and weather constraints.*
 - **遥感大模型 Remote-sensing foundation models**：多模态大模型垂类微调、留出数据评估与上线门槛。
   *Vertical fine-tuning of multimodal LLMs, held-out evaluation and release gates.*
-- **灾害链推演 Disaster-chain simulation**：空间化知识图谱 + 多过程仿真，可由实时事件、人工情景或遥感识别结果触发。
-  *Spatial knowledge graphs + multi-process simulation, triggered by live events, scenarios or remote-sensing detections.*
+- **灾害链推演 Disaster-chain simulation**（面向时空智能体 Spatiotemporal AI Agent）：空间化知识图谱 + 多过程仿真，可由实时事件、人工情景或遥感识别结果触发。
+  *Toward spatiotemporal AI agents: Spatial knowledge graphs + multi-process simulation, triggered by live events, scenarios or remote-sensing detections.*
 
 ## 我怎么思考 · How I think about it
 
